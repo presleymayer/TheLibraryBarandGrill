@@ -545,3 +545,7 @@ html{scroll-behavior:smooth}
 .visit-head .page-sub{position:relative;display:inline-block}
 .card-seal{position:absolute;left:calc(100% + 130px);top:50%;width:90px;height:90px;margin-top:-30px;color:var(--stamp);transform:rotate(-14deg);opacity:.8;pointer-events:none}
 @media (max-width:1000px){.card-seal{display:none}}
+
+.work-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:10px}
+.work-row+.work-row{margin-top:10px}
+@media (max-width:600px){.work-row{grid-template-columns:1fr}.work-row+.work-row{margin-top:20px}}
