@@ -543,5 +543,5 @@ html{scroll-behavior:smooth}
 .tag.wiggle{animation:wiggle 4s ease-in-out infinite}
 
 .visit-head .page-sub{position:relative;display:inline-block}
-.card-seal{position:absolute;left:calc(100% + 40px);top:50%;width:116px;height:116px;margin-top:-58px;color:var(--stamp);transform:rotate(-14deg);opacity:.8;pointer-events:none}
+.card-seal{position:absolute;left:calc(100% + 130px);top:50%;width:90px;height:90px;margin-top:-30px;color:var(--stamp);transform:rotate(-14deg);opacity:.8;pointer-events:none}
 @media (max-width:1000px){.card-seal{display:none}}
