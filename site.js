@@ -229,7 +229,7 @@ function hourGroups(){
 /* Visit page hours card. Today's line is bold */
 function fillHours(){
   const today=chicagoNow().day;
-  $("hours").innerHTML=hourGroups().map(g=>`<div${g.days.includes(today)?' class="today"':""}><dt>${g.label}</dt><dd>${g.time}</dd></div>`).join("");
+  $("hours").innerHTML=hourGroups().map(...).join("");
 }
 /* Footer hours, on every page */
 function fillFootHours(){
