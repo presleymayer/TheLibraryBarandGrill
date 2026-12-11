@@ -306,6 +306,11 @@ img{display:block;max-width:100%;height:auto}
 .board-top{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,24px);margin:0 0 14px}
 .d-mug{width:58px;height:66px;transform:rotate(-8deg)}
 .d-pizza{width:62px;height:62px;transform:rotate(10deg)}
+.d-mug{animation:mugdance 2.4s ease-in-out infinite;transform-origin:50% 90%}
+.d-pizza{animation:pizzadance 2.4s ease-in-out infinite .6s;transform-origin:50% 90%}
+@keyframes mugdance{0%,100%{transform:rotate(-8deg) translateY(0)}25%{transform:rotate(-16deg) translateY(-4px)}50%{transform:rotate(-8deg) translateY(0)}75%{transform:rotate(0deg) translateY(-4px)}}
+@keyframes pizzadance{0%,100%{transform:rotate(10deg) translateY(0)}25%{transform:rotate(18deg) translateY(-4px)}50%{transform:rotate(10deg) translateY(0)}75%{transform:rotate(2deg) translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.d-mug,.d-pizza{animation:none}}
 .d-vine{flex:1 1 auto;min-width:0;max-width:560px;height:30px}
 .d-star{position:absolute;width:30px;height:30px}
 .d-tl{top:18px;left:22px}.d-tr{top:22px;right:26px;width:34px;height:34px}.d-bl{bottom:22px;left:30px;width:24px;height:24px}
