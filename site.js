@@ -36,7 +36,7 @@ const LIB = {
       {cat:"Appetizers", items:[
         ["House Made Salsa","4.95","served with chips",""],
         ["Made-to-order Guacamole","9.95","served with chips & salsa",""],
-        ["Spinach Queso Dip","10.95","served with chips & salsa",""],
+        ["Spinach Queso Dip","10.95","served with chips & salsa","Staff pick"],
         ["Roasted Garlic Hummus","8.95","served with toast points & carrots",""],
         ["Sourdough Pretzel","5.95 / 10.95","one or two pretzels, with your choice of IPA mustard, beer cheese, or ranch",""],
         {h:"Nachos · served with pico de gallo & salsa"},
