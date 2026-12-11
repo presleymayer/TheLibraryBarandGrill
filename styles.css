@@ -536,3 +536,7 @@ html{scroll-behavior:smooth}
 .tag.alt{transform:rotate(5deg)}
 .tag.green{color:var(--green)}
 .tag.wiggle{animation:wiggle 4s ease-in-out infinite}
+
+.info{position:relative}
+.card-seal{position:absolute;right:-36px;bottom:-40px;width:120px;height:120px;color:var(--stamp);transform:rotate(-12deg);opacity:.8;pointer-events:none}
+@media (max-width:680px){.card-seal{right:6px;bottom:-34px;width:96px;height:96px}}
