@@ -536,3 +536,4 @@ html{scroll-behavior:smooth}
 .tag{display:inline-block;color:var(--stamp);border:2px solid;padding:3px 9px;font:700 11px/1.1 var(--f-type);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-6deg);opacity:.85;vertical-align:middle;margin-left:10px}
 .tag.alt{transform:rotate(5deg)}
 .tag.green{color:var(--green)}
+.tag.wiggle{animation:wiggle 4s ease-in-out infinite}
