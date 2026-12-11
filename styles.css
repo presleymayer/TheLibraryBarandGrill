@@ -517,3 +517,8 @@ html{scroll-behavior:smooth}
 /* Contact: little stamp on the request slip, hanging off the bottom corner */
 .slip-stamp{position:absolute;right:-12px;bottom:-16px;z-index:1;color:var(--stamp);background:#FCF6E4;border:2px solid;padding:4px 10px;font:700 12px/1.1 var(--f-call);letter-spacing:.16em;text-transform:uppercase;transform:rotate(-7deg);opacity:.9}
 @media (max-width:680px){.slip-stamp{right:10px;bottom:-14px}}
+
+/* Jobs: tighter spacing between the header and the form */
+.jobs-head{padding-block:64px 44px}
+.apply{padding-top:40px}
+@media (max-width:680px){.jobs-head{padding-block:48px 32px}.apply{padding-top:28px}}
