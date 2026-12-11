@@ -79,14 +79,7 @@
           </div>
         </fieldset>
 
-        <fieldset class="step"><legend><i>4</i> A little about you <small>(optional)</small></legend>
-          <div class="fields">
-            <label class="field wide"><span class="lbl">Experience, and anything else we should know</span><textarea id="job-notes" rows="4"></textarea></label>
-            <label class="field wide"><span class="lbl">Resume</span><input id="job-resume" type="file" accept=".pdf,.doc,.docx"></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="step"><legend><i>5</i> A few quick questions</legend>
+                <fieldset class="step"><legend><i>4</i> A few quick questions</legend>
           <div class="fields">
           <div class="field wide q"><span class="lbl">Are you over 18 years of age? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-18" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-18" value="No"><span>No</span></label></div></div>
           <div class="field wide q"><span class="lbl">Are you a citizen of, or legally permitted to work in, the United States? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-work" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-work" value="No"><span>No</span></label></div></div>
@@ -96,17 +89,19 @@
           </div>
         </fieldset>
 
-        <fieldset class="step"><legend><i>6</i> Education &amp; work history <small>(optional)</small></legend>
+        <fieldset class="step"><legend><i>5</i> Education &amp; work history <small>(optional)</small></legend>
           <div class="fields">
-            <label class="field wide"><span class="lbl">High school education <small>School, city, year</small></span><input name="edu-hs"></label>
-            <label class="field wide"><span class="lbl">Higher education <small>School, degree or program, year</small></span><input name="edu-higher"></label>
-            <label class="field wide"><span class="lbl">Work experience #1 <small>Where, your role, and when</small></span><textarea name="work-1" rows="2"></textarea></label>
-            <label class="field wide"><span class="lbl">Work experience #2</span><textarea name="work-2" rows="2"></textarea></label>
-            <label class="field wide"><span class="lbl">Work experience #3</span><textarea name="work-3" rows="2"></textarea></label>
+            <label class="field"><span class="lbl">High school <small>School, city, year</small></span><input name="edu-hs"></label>
+            <label class="field"><span class="lbl">College or trade school <small>School, program, year</small></span><input name="edu-higher"></label>
+            <div class="field wide"><span class="lbl">Work experience <small>Most recent first</small></span>
+              <div class="work-row"><input name="work-1-place" placeholder="Where" aria-label="Job 1: where"><input name="work-1-role" placeholder="Your role" aria-label="Job 1: your role"><input name="work-1-when" placeholder="When" aria-label="Job 1: when"></div>
+              <div class="work-row"><input name="work-2-place" placeholder="Where" aria-label="Job 2: where"><input name="work-2-role" placeholder="Your role" aria-label="Job 2: your role"><input name="work-2-when" placeholder="When" aria-label="Job 2: when"></div>
+              <div class="work-row"><input name="work-3-place" placeholder="Where" aria-label="Job 3: where"><input name="work-3-role" placeholder="Your role" aria-label="Job 3: your role"><input name="work-3-when" placeholder="When" aria-label="Job 3: when"></div>
+            </div>
           </div>
         </fieldset>
 
-        <fieldset class="step"><legend><i>7</i> Last thing</legend>
+        <fieldset class="step"><legend><i>6</i> Last thing</legend>
           <div class="fields">
           <div class="field wide q"><span class="lbl">Do we have your permission to verify these statements? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-verify" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-verify" value="No"><span>No</span></label></div></div>
             <label class="field wide"><span class="lbl">Were you referred by a current or former staff member? <small>If so, tell us who, so we can thank them</small></span><input name="referred"></label>
