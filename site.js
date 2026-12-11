@@ -229,11 +229,11 @@ function hourGroups(){
 /* Visit page hours card. Today's line is bold */
 function fillHours(){
   const today=chicagoNow().day;
-  $("hours").innerHTML=hourGroups().map(...).join("");
+    $("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<div${i===today?' class="today"':""}><dt>${DAYS[i]}</dt><dd>${fmt(LIB.hours[i][0])} – ${fmt(LIB.hours[i][1])}</dd></div>`).join("");
 }
 /* Footer hours, on every page */
 function fillFootHours(){
-  $("foot-hours").innerHTML=hourGroups().map(g=>`<li><span>${g.label}</span><span class="t">${g.time}</span></li>`).join("");
+$("foot-hours").innerHTML=hourGroups().map(g=>`<li><span>${g.label}</span><span class="t">${g.time}</span></li>`).join("");
 }
 
 /* Job application: availability grid */
