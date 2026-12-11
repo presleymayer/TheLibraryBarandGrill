@@ -258,6 +258,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   menuSpy();
   initSlides();
 
+  const sendMail=(subject,data)=>fetch("https://formsubmit.co/ajax/john@gldining.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({_subject:subject,_template:"table",_captcha:"false",...data})}).catch(()=>{});
   const form=$("jobForm");
   if(form){
     const grid=$("avail");
@@ -282,6 +283,7 @@ document.addEventListener("DOMContentLoaded",()=>{
       $("card-cant").textContent=$("job-cant").value.trim()||"Nothing listed";
       $("card-avail").innerHTML=Object.entries(byDay).map(([d,s])=>`<li><b>${d}</b> ${s.join(", ")}</li>`).join("");
       $("card-hi").textContent=`Thanks, ${name}.`;
+      sendMail("New job application: "+$("job-name").value.trim(),{...Object.fromEntries(new FormData(form)),name:$("job-name").value.trim(),email:$("job-email").value.trim(),phone:$("job-phone").value.trim(),role:form.role.value,availability:Object.entries(byDay).map(([d,s])=>d+": "+s.join(", ")).join(" | "),cant_work:$("job-cant").value.trim(),start_date:$("job-start").value,hours_per_week:$("job-hours").value});
       form.hidden=true; $("jobDone").hidden=false; $("jobDone").focus(); window.scrollTo({top:$("jobDone").offsetTop-90,behavior:"smooth"});
     });
     /* "Please explain" boxes open only on the answer that needs explaining (Yes, or No where marked data-on="No") */
@@ -297,6 +299,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     slip.addEventListener("submit",e=>{
       e.preventDefault(); if(!slip.reportValidity()) return;
       $("slip-hi").textContent=`Thanks, ${$("s-name").value.trim().split(" ")[0]||"friend"}.`;
+      sendMail("New message from the website",{name:$("s-name").value.trim(),email:$("s-email").value.trim(),topic:(slip.querySelector('input[name="topic"]:checked')||{}).value||"",message:$("s-msg").value.trim()});
       slip.hidden=true; $("slipDone").hidden=false; $("slipDone").focus();
     });
     $("slip-again").addEventListener("click",()=>{slip.reset(); $("slipDone").hidden=true; slip.hidden=false; $("s-name").focus();});
