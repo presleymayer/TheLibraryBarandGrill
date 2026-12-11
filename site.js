@@ -26,11 +26,11 @@ const LIB = {
     /* Deals, checked against the printed menu and the chalkboards in the bar (Dec 2026) */
     deals:[
       {tag:"Every day · 3–6pm", title:"Happy Hour", text:"$2 off every draft beer and house wine", ink:"yellow"},
-      {tag:"Happy hour · dine-in", title:"$7 Pizzas", text:"Any 10\" pizza for $7 when you buy a drink", ink:"pink"},
-      {tag:"All day Sunday", title:"Sunday Pizza Deal", text:"The $7 pizza deal runs all day on Sundays", ink:"green"},
-      {tag:"Every Tuesday", title:"$2 Tuesdays", text:"Ask your bartender what's $2 this week", ink:"blue"},
+      {tag:"Happy hour · dine-in", title:"$7 Pizza & ½ Price Nachos", text:"Any 10\" pizza for $7 when you buy a drink, plus half-price nachos", ink:"pink"},
+      {tag:"All day Sunday", title:"Sunday Slice Deal", text:"$7 pizzas from open to close, no happy hour required", ink:"green"},
+      {tag:"Every Tuesday", title:"$2 Tuesdays", text:"$2 Twisted Teas and $2 chambongs. Ask your bartender what else is $2 this week.", ink:"blue"},
       {tag:"Made in Oklahoma", title:"MIO Beer Flights", text:"Pick any 4 Oklahoma drafts. Price varies slightly", ink:"yellow"},
-      {tag:"Holiday special · $4", title:"Christmas Cookie Shot", text:"Vanilla vodka, amaretto & cranberry juice", ink:"pink"}
+      {tag:"Seasonal specials", title:"Seasonal Shots & Drinks", text:"New flavors every season. Ask what's pouring now.", ink:"pink"},
     ],
     menu:[
       {cat:"Appetizers", items:[
