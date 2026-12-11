@@ -542,6 +542,6 @@ html{scroll-behavior:smooth}
 .tag.green{color:var(--green)}
 .tag.wiggle{animation:wiggle 4s ease-in-out infinite}
 
-.info{position:relative}
-.card-seal{position:absolute;left:-92px;top:-100px;width:116px;height:116px;color:var(--stamp);transform:rotate(-14deg);opacity:.8;pointer-events:none}
-@media (max-width:680px){.card-seal{left:6px;top:-40px;width:90px;height:90px}}
+.visit-head .wrap{position:relative}
+.card-seal{position:absolute;left:470px;top:110px;width:116px;height:116px;color:var(--stamp);transform:rotate(-14deg);opacity:.8;pointer-events:none}
+@media (max-width:1000px){.card-seal{display:none}}
