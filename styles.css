@@ -532,3 +532,7 @@ html{scroll-behavior:smooth}
 .jobs-head{padding-block:64px 44px}
 .apply{padding-top:40px}
 @media (max-width:680px){.jobs-head{padding-block:48px 32px}.apply{padding-top:28px}}
+
+.tag{display:inline-block;color:var(--stamp);border:2px solid;padding:3px 9px;font:700 11px/1.1 var(--f-type);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-6deg);opacity:.85;vertical-align:middle;margin-left:10px}
+.tag.alt{transform:rotate(5deg)}
+.tag.green{color:var(--green)}
