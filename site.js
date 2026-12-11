@@ -160,8 +160,8 @@ function fillSpecials(){
 const NUMS=["I","II","III","IV","V","VI","VII","VIII","IX","X"];
 function itemHTML(it){
   if(it.h) return `<h3 class="m-sub">${esc(it.h)}</h3>`;
-  const [n,p,d]=it;
-  return `<div class="m-item"><p class="m-row"><span class="m-name">${esc(n)}</span>${p?`<span class="m-lead" aria-hidden="true"></span><span class="m-price">${esc(p)}</span>`:""}</p>${d?`<p class="m-desc">${esc(d)}</p>`:""}</div>`;
+  const [n,p,d,t]=it;
+  return `<div class="m-item"><p class="m-row"><span class="m-name">${esc(n)}</span>${t?`<span class="tag" aria-hidden="true">${esc(t)}</span>`:""}${p?`<span class="m-lead" aria-hidden="true"></span><span class="m-price">${esc(p)}</span>`:""}</p>${d?`<p class="m-desc">${esc(d)}</p>`:""}</div>`;
 }
 function menuHTML(i){
   const cat=LIB.menu[i];
