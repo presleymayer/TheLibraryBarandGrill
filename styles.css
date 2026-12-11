@@ -352,8 +352,15 @@ img{display:block;max-width:100%;height:auto}
 .od-joke{font:400 clamp(21px,2.2vw,25px)/1.25 var(--f-display);max-width:34ch;margin:0 auto 8px;text-wrap:balance}
 .od-line{font:400 14px/1.5 var(--f-type);color:#3a3427;text-wrap:balance}
 .od-stamp{position:absolute;right:-18px;bottom:-20px;color:var(--crimson);border:2px solid;padding:3px 9px;font:700 11px/1.1 var(--f-type);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-7deg);opacity:.85;background:#FCF6E4}
-.od-stamp{transition:transform .3s}
-.overdue:hover .od-stamp{transform:rotate(-12deg) scale(1.08)}
+.od-stamp{animation:wiggle 4s ease-in-out infinite}
+@keyframes wiggle{
+  0%,80%,100%{transform:rotate(-7deg)}
+  84%{transform:rotate(-12deg)}
+  88%{transform:rotate(-3deg)}
+  92%{transform:rotate(-10deg)}
+  96%{transform:rotate(-6deg)}
+}
+@media (prefers-reduced-motion:reduce){.od-stamp{animation:none}}
 @media (max-width:900px){.ou-in{grid-template-columns:1fr}}
 @media (max-width:680px){.ou-band{padding-block:0 64px}.ou-in{padding:28px 18px 30px}.overdue{padding:22px 18px 22px}.od-stamp{position:static;display:inline-block;margin-top:14px;transform:rotate(-6deg)}}
 @media (max-width:1220px){.ou-in{margin-inline:var(--gut)}}
