@@ -530,7 +530,7 @@ html{scroll-behavior:smooth}
 .c-row .c-status span{display:inline}
 /* Contact: little stamp on the request slip, hanging off the bottom corner */
 .slip-stamp{position:absolute;right:-18px;bottom:-30px;z-index:1;width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--stamp);background:#FCF6E4;border:2px solid;box-shadow:inset 0 0 0 4px #FCF6E4,inset 0 0 0 5px currentColor;font:700 11px/1.3 var(--f-call);letter-spacing:.14em;text-transform:uppercase;transform:rotate(-10deg);opacity:.9}
-@media (max-width:680px){.slip-stamp{right:10px;bottom:-14px}}
+@media (max-width:1100px){.slip-stamp{right:8px;bottom:-30px}}
 
 /* Jobs: tighter spacing between the header and the form */
 .jobs-head{padding-block:64px 44px}
